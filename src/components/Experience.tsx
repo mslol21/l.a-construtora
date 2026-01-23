@@ -23,7 +23,7 @@ const Experience = () => {
             <span className="text-navy">qualidade</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Nossa experiência na L.A Calhas Inoxel e Coifas é a base sólida para
+            Nossa experiência na L.A Calhas inox é a base sólida para
             os serviços da L.A Construtora.
           </p>
         </div>
@@ -53,7 +53,7 @@ const Experience = () => {
             <div className="relative h-56">
               <img
                 src={experienceImage}
-                alt="L.A Calhas Inoxel e Coifas"
+                alt="L.A Calhas inoxoifas"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-navy/80 to-navy/20" />
@@ -65,11 +65,11 @@ const Experience = () => {
             </div>
             <div className="p-6 lg:p-8">
               <h3 className="font-heading text-xl lg:text-2xl font-bold text-foreground mb-4">
-                L.A Calhas Inoxel e Coifas
+                L.A Calhas inox
               </h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Atuando há mais de 10 anos no mercado, a L.A Calhas Inoxel e
-                Coifas é referência em fabricação e instalação de:
+                Atuando há mais de 10 anos no mercado, a L.A Calhas inox 
+                é referência em fabricação e instalação de:
               </p>
               <ul className="space-y-2">
                 <li className="flex items-center gap-2 text-foreground">
@@ -78,15 +78,11 @@ const Experience = () => {
                 </li>
                 <li className="flex items-center gap-2 text-foreground">
                   <div className="w-1.5 h-1.5 bg-gold rounded-full" />
-                  Coifas industriais e residenciais
-                </li>
-                <li className="flex items-center gap-2 text-foreground">
-                  <div className="w-1.5 h-1.5 bg-gold rounded-full" />
                   Estruturas metálicas especiais
                 </li>
                 <li className="flex items-center gap-2 text-foreground">
                   <div className="w-1.5 h-1.5 bg-gold rounded-full" />
-                  Equipamentos para cozinhas profissionais
+                  Projetos sob medida em aço inox
                 </li>
               </ul>
             </div>
@@ -145,8 +141,8 @@ const Experience = () => {
           </h4>
           <p className="text-muted-foreground max-w-xl mx-auto">
             Em breve, apresentaremos aqui os projetos realizados pela L.A
-            Construtora. Enquanto isso, nossa experiência da L.A Calhas Inoxel e
-            Coifas garante a qualidade dos nossos serviços.
+            Construtora. Enquanto isso, nossa experiência da L.A Calhas inox
+            garante a qualidade dos nossos serviços.
           </p>
         </div>
       </div>

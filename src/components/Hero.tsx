@@ -1,6 +1,6 @@
 import { ArrowRight, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroImage from "@/assets/hero-construction.jpg";
+import heroImage from "@/assets/obra-metalica.png";
 
 const Hero = () => {
   const scrollToContact = () => {
@@ -45,17 +45,12 @@ const Hero = () => {
 
           {/* Headline */}
           <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground leading-tight mb-6">
-            Construindo seu futuro com{" "}
-            <span className="text-gold">solidez</span> e{" "}
-            <span className="text-gold">confiança</span>
+            Construção residencial, reformas e <span className="text-gold">estruturas metálicas</span> com gestão completa de obra
           </h1>
 
           {/* Subheadline */}
           <p className="text-lg md:text-xl text-primary-foreground/85 leading-relaxed mb-8 max-w-2xl">
-            A L.A Construtora nasce da experiência consolidada da{" "}
-            <strong className="text-gold">L.A Calhas Inoxel e Coifas</strong>,
-            trazendo anos de excelência em estruturas metálicas para o mercado
-            da construção civil.
+            Do projeto à entrega das chaves, com <strong className="text-gold">prazo garantido</strong> e acompanhamento técnico especializado.
           </p>
 
           {/* CTA Buttons */}
@@ -72,10 +67,10 @@ const Hero = () => {
               onClick={openWhatsApp}
               variant="outline"
               size="lg"
-              className="border-2 border-primary-foreground/50 text-primary-foreground hover:bg-primary-foreground hover:text-navy font-semibold text-base px-8 py-6 backdrop-blur-sm"
+              className="border-2 border-white bg-white text-navy hover:bg-white/90 font-semibold text-base px-8 py-6 shadow-medium transition-all hover:shadow-strong hover:-translate-y-0.5"
             >
               <Phone className="mr-2 h-5 w-5" />
-              Fale pelo WhatsApp
+              Agendar Visita Técnica
             </Button>
           </div>
 

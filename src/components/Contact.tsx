@@ -98,13 +98,11 @@ const Contact = () => {
           <span className="inline-block text-gold font-semibold text-sm uppercase tracking-wider mb-3">
             Contato
           </span>
-          <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-            Vamos conversar sobre seu{" "}
-            <span className="text-navy">projeto</span>
+            <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
+            Solicite uma <span className="text-navy">visita técnica</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Entre em contato conosco para tirar dúvidas, solicitar orçamentos ou
-            agendar uma visita técnica.
+            Converse com um especialista e receba uma avaliação sem compromisso para o seu projeto.
           </p>
         </div>
 
@@ -112,7 +110,7 @@ const Contact = () => {
           {/* Contact Form */}
           <div className="bg-card rounded-2xl p-6 md:p-8 shadow-card animate-slide-in-left">
             <h3 className="font-heading text-xl font-bold text-foreground mb-6">
-              Envie uma mensagem
+              Agende sua Avaliação
             </h3>
             <form onSubmit={handleSubmit} className="space-y-5">
               <div>
@@ -179,14 +177,14 @@ const Contact = () => {
                   htmlFor="message"
                   className="block text-sm font-medium text-foreground mb-2"
                 >
-                  Mensagem
+                  Sobre a obra
                 </label>
                 <Textarea
                   id="message"
                   name="message"
                   value={formData.message}
                   onChange={handleChange}
-                  placeholder="Descreva seu projeto ou dúvida..."
+                  placeholder="Descreva brevemente sua necessidade (construção, reforma, estrutura...)"
                   rows={5}
                   className="bg-background border-border focus:border-navy focus:ring-navy resize-none"
                   maxLength={1000}
@@ -202,7 +200,7 @@ const Contact = () => {
                   "Enviando..."
                 ) : (
                   <>
-                    Enviar mensagem
+                    Solicitar Orçamento
                     <Send className="ml-2 h-4 w-4" />
                   </>
                 )}

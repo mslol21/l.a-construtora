@@ -1,5 +1,5 @@
 import { CheckCircle, Award, Users, Shield } from "lucide-react";
-import experienceImage from "@/assets/experience-calhas.jpg";
+import experienceImage from "@/assets/obra-metalica.png";
 
 const About = () => {
   const values = [
@@ -24,12 +24,14 @@ const About = () => {
   ];
 
   const differentials = [
-    "Experiência comprovada em estruturas metálicas",
-    "Equipe qualificada e comprometida",
-    "Materiais de primeira qualidade",
-    "Acompanhamento personalizado",
-    "Cumprimento rigoroso de prazos",
-    "Orçamentos transparentes e justos",
+    "Atuação rigorosa conforme normas técnicas (NBR)",
+    "Experiência consolidada em estruturas metálicas",
+    "Planejamento e controle físico-financeiro de obra",
+    "Equipe técnica altamente qualificada",
+    "Materiais de procedência garantida",
+    "Acompanhamento técnico em todas as fases",
+    "Cumprimento rigoroso de cronograma",
+    "Transparência em orçamentos e vistorias",
   ];
 
   return (
@@ -57,16 +59,16 @@ const About = () => {
             <div className="relative rounded-2xl overflow-hidden shadow-strong">
               <img
                 src={experienceImage}
-                alt="L.A Calhas Inoxel e Coifas - Experiência em estruturas metálicas"
+                alt="L.A Calhas inox - Experiência em calhas inox"
                 className="w-full h-80 md:h-96 object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-navy/80 to-transparent" />
               <div className="absolute bottom-6 left-6 right-6">
                 <p className="text-primary-foreground font-medium text-lg">
-                  L.A Calhas Inoxel e Coifas
+                  L.A Calhas inox
                 </p>
                 <p className="text-primary-foreground/80 text-sm">
-                  Anos de excelência em estruturas metálicas
+                  Anos de excelência em calhas de aço inox
                 </p>
               </div>
             </div>
@@ -83,9 +85,9 @@ const About = () => {
               <p>
                 A <strong className="text-foreground">L.A Construtora</strong>{" "}
                 surge como uma evolução natural da experiência adquirida pela{" "}
-                <strong className="text-navy">L.A Calhas Inoxel e Coifas</strong>
+                <strong className="text-navy">L.A Calhas inox</strong>
                 , empresa consolidada no mercado de fabricação e instalação de
-                calhas, coifas e estruturas em aço inox.
+                calhas e rufos em aço inox.
               </p>
               <p>
                 Com mais de uma década atuando com excelência em estruturas

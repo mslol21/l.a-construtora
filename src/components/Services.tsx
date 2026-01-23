@@ -1,9 +1,9 @@
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import residentialImage from "@/assets/service-residential.jpg";
+import residentialImage from "@/assets/obra-residencial.png";
 import reformImage from "@/assets/service-reform.jpg";
-import maintenanceImage from "@/assets/service-maintenance.jpg";
-import projectsImage from "@/assets/service-projects.jpg";
+import maintenanceImage from "@/assets/obra-fundacao.png";
+import projectsImage from "@/assets/equipe-obra.png";
 
 const Services = () => {
   const services = [
@@ -11,29 +11,29 @@ const Services = () => {
       image: residentialImage,
       title: "Construção Residencial",
       description:
-        "Construção de casas e residências do projeto à entrega das chaves. Trabalhamos com atenção aos detalhes para transformar o sonho da sua casa própria em realidade.",
-      features: ["Projetos personalizados", "Acabamento de qualidade", "Prazo garantido"],
+        "Execução completa de obras residenciais, desde a infraestrutura até a entrega das chaves, com foco em qualidade técnica e rigoroso controle de prazos.",
+      features: ["Fundação e Alvenaria", "Estrutura e Telhado", "Acabamento de Alto Padrão", "Cronograma físico-financeiro"],
     },
     {
       image: reformImage,
       title: "Reformas e Ampliações",
       description:
-        "Reformas completas e ampliações para renovar e valorizar seu imóvel. Do planejamento à execução, cuidamos de cada etapa com profissionalismo.",
-      features: ["Planejamento detalhado", "Mínimo impacto no dia a dia", "Valorização do imóvel"],
+        "Especialistas em renovação de espaços com segurança e inteligência. Realizamos intervenções estruturais e ampliações planejadas para valorizar seu imóvel.",
+      features: ["Reformas estruturais", "Adequações técnicas", "Ampliação com cálculo estrutural", "Gestão de resíduos"],
     },
     {
       image: maintenanceImage,
       title: "Manutenção Predial",
       description:
-        "Serviços de manutenção preventiva e corretiva para edificações residenciais e comerciais. Mantemos seu patrimônio sempre em perfeitas condições.",
-      features: ["Manutenção preventiva", "Reparos emergenciais", "Laudos técnicos"],
+        "Serviços de manutenção preventiva e corretiva para garantir a durabilidade e segurança das edificações. Diagnóstico técnico e soluções eficientes.",
+      features: ["Impermeabilização", "Manutenção Hidráulica e Elétrica", "Pintura Externa", "Laudos de Inspeção"],
     },
     {
       image: projectsImage,
-      title: "Projetos Sob Medida",
+      title: "Estruturas Metálicas",
       description:
-        "Desenvolvimento de projetos customizados para atender às necessidades específicas de cada cliente, com acompanhamento técnico especializado.",
-      features: ["Consultoria especializada", "Soluções criativas", "Acompanhamento integral"],
+        "Projetos e montagem de estruturas metálicas para galpões, coberturas e mezaninos, unindo a força do metal com a precisão da engenharia.",
+      features: ["Fabricação Própria", "Montagem Especializada", "Cálculo Estrutural", "Proteção Anticorrosiva"],
     },
   ];
 
