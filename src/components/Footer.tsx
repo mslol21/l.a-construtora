@@ -36,7 +36,7 @@ const Footer = () => {
             </div>
             <p className="text-primary-foreground/70 leading-relaxed mb-4 max-w-md">
               Construindo com a solidez e confiança que só anos de experiência
-              podem proporcionar. Nascida da excelência da L.A Calhas inox.
+              podem proporcionar. Excelência em cada detalhe.
             </p>
             <p className="text-primary-foreground/50 text-sm">
               Construção residencial • Reformas • Manutenção predial

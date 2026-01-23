@@ -47,8 +47,7 @@ const About = () => {
             <span className="text-navy">tradição</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Conheça a história por trás da L.A Construtora e nossa conexão com
-            anos de experiência no mercado.
+            Conheça a história de compromisso e solidez da L.A Construtora.
           </p>
         </div>
 
@@ -59,16 +58,16 @@ const About = () => {
             <div className="relative rounded-2xl overflow-hidden shadow-strong">
               <img
                 src={experienceImage}
-                alt="L.A Calhas inox - Experiência em calhas inox"
+                alt="L.A Construtora - Obras com qualidade"
                 className="w-full h-80 md:h-96 object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-navy/80 to-transparent" />
               <div className="absolute bottom-6 left-6 right-6">
                 <p className="text-primary-foreground font-medium text-lg">
-                  L.A Calhas inox
+                  L.A Construtora
                 </p>
                 <p className="text-primary-foreground/80 text-sm">
-                  Anos de excelência em calhas de aço inox
+                  Anos de excelência em construção civil
                 </p>
               </div>
             </div>
@@ -84,23 +83,21 @@ const About = () => {
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>
                 A <strong className="text-foreground">L.A Construtora</strong>{" "}
-                surge como uma evolução natural da experiência adquirida pela{" "}
-                <strong className="text-navy">L.A Calhas inox</strong>
-                , empresa consolidada no mercado de fabricação e instalação de
-                calhas e rufos em aço inox.
+                nasceu com o propósito de oferecer soluções completas e de alta 
+                qualidade em construção civil, unindo conhecimento técnico e 
+                comprometimento.
               </p>
               <p>
-                Com mais de uma década atuando com excelência em estruturas
-                metálicas, nossos sócios decidiram expandir sua atuação para o
-                mercado da construção civil, levando consigo todo o conhecimento
-                técnico, comprometimento com qualidade e relacionamento de
-                confiança construído ao longo dos anos.
+                Com anos de atuação no mercado, nossa equipe é formada por 
+                profissionais experientes que buscam a excelência em cada etapa 
+                da obra. Entendemos que construir é realizar sonhos, e por isso 
+                pautamos nosso trabalho na transparência e no respeito ao cliente.
               </p>
               <p>
                 Hoje, a L.A Construtora está preparada para atender clientes
                 residenciais e comerciais, oferecendo serviços completos de
                 construção, reforma e manutenção predial com a mesma dedicação e
-                profissionalismo que sempre marcou nossa trajetória.
+                profissionalismo que marca nossa trajetória.
               </p>
             </div>
 

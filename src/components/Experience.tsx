@@ -1,5 +1,4 @@
 import { Building2, Wrench, Clock, Award } from "lucide-react";
-import experienceImage from "@/assets/experience-calhas.jpg";
 import heroImage from "@/assets/hero-construction.jpg";
 
 const Experience = () => {
@@ -23,8 +22,8 @@ const Experience = () => {
             <span className="text-navy">qualidade</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Nossa experiência na L.A Calhas inox é a base sólida para
-            os serviços da L.A Construtora.
+            Nossa experiência no setor é a base sólida para entregar 
+            os melhores serviços de construção civil.
           </p>
         </div>
 
@@ -47,102 +46,55 @@ const Experience = () => {
         </div>
 
         {/* Experience Content */}
-        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
-          {/* L.A Calhas Card */}
-          <div className="bg-card rounded-2xl overflow-hidden shadow-card card-hover">
-            <div className="relative h-56">
-              <img
-                src={experienceImage}
-                alt="L.A Calhas inoxoifas"
-                className="w-full h-full object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-navy/80 to-navy/20" />
-              <div className="absolute bottom-4 left-4">
-                <span className="bg-gold text-navy-dark text-xs font-bold px-3 py-1 rounded-full">
-                  Empresa Ativa
-                </span>
+        <div className="max-w-4xl mx-auto">
+          <div className="bg-card rounded-2xl overflow-hidden shadow-card hover:shadow-strong transition-all duration-300">
+            <div className="grid md:grid-cols-2">
+              <div className="relative h-64 md:h-full min-h-[300px]">
+                <img
+                  src={heroImage}
+                  alt="L.A Construtora - Obras em expansão"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy/80 to-navy/20 md:bg-gradient-to-r" />
               </div>
-            </div>
-            <div className="p-6 lg:p-8">
-              <h3 className="font-heading text-xl lg:text-2xl font-bold text-foreground mb-4">
-                L.A Calhas inox
-              </h3>
-              <p className="text-muted-foreground leading-relaxed mb-4">
-                Atuando há mais de 10 anos no mercado, a L.A Calhas inox 
-                é referência em fabricação e instalação de:
-              </p>
-              <ul className="space-y-2">
-                <li className="flex items-center gap-2 text-foreground">
-                  <div className="w-1.5 h-1.5 bg-gold rounded-full" />
-                  Calhas e rufos em aço inox
-                </li>
-                <li className="flex items-center gap-2 text-foreground">
-                  <div className="w-1.5 h-1.5 bg-gold rounded-full" />
-                  Estruturas metálicas especiais
-                </li>
-                <li className="flex items-center gap-2 text-foreground">
-                  <div className="w-1.5 h-1.5 bg-gold rounded-full" />
-                  Projetos sob medida em aço inox
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          {/* L.A Construtora Card */}
-          <div className="bg-card rounded-2xl overflow-hidden shadow-card card-hover">
-            <div className="relative h-56">
-              <img
-                src={heroImage}
-                alt="L.A Construtora - Obras em expansão"
-                className="w-full h-full object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-navy/80 to-navy/20" />
-              <div className="absolute bottom-4 left-4">
-                <span className="bg-navy text-primary-foreground text-xs font-bold px-3 py-1 rounded-full">
-                  Em Expansão
+              <div className="p-8 lg:p-10 flex flex-col justify-center">
+                <span className="text-gold font-bold text-xs uppercase tracking-widest mb-2 block">
+                  Excelência Técnica
                 </span>
+                <h3 className="font-heading text-2xl lg:text-3xl font-bold text-foreground mb-4">
+                  L.A Construtora
+                </h3>
+                <p className="text-muted-foreground leading-relaxed mb-6">
+                  Estamos prontos para entregar projetos de construção civil 
+                  com excelência, segurança e qualidade técnica em cada etapa:
+                </p>
+                <ul className="space-y-3">
+                  {[
+                    "Construções residenciais completas",
+                    "Reformas e ampliações",
+                    "Projetos comerciais",
+                    "Manutenção predial especializada"
+                  ].map((item, i) => (
+                    <li key={i} className="flex items-center gap-3 text-foreground font-medium">
+                      <div className="w-2 h-2 bg-gold rounded-full" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
               </div>
-            </div>
-            <div className="p-6 lg:p-8">
-              <h3 className="font-heading text-xl lg:text-2xl font-bold text-foreground mb-4">
-                L.A Construtora
-              </h3>
-              <p className="text-muted-foreground leading-relaxed mb-4">
-                Nascida da expertise acumulada, a L.A Construtora está pronta
-                para entregar projetos de construção civil com a mesma
-                excelência:
-              </p>
-              <ul className="space-y-2">
-                <li className="flex items-center gap-2 text-foreground">
-                  <div className="w-1.5 h-1.5 bg-gold rounded-full" />
-                  Construções residenciais completas
-                </li>
-                <li className="flex items-center gap-2 text-foreground">
-                  <div className="w-1.5 h-1.5 bg-gold rounded-full" />
-                  Reformas e ampliações
-                </li>
-                <li className="flex items-center gap-2 text-foreground">
-                  <div className="w-1.5 h-1.5 bg-gold rounded-full" />
-                  Projetos comerciais
-                </li>
-                <li className="flex items-center gap-2 text-foreground">
-                  <div className="w-1.5 h-1.5 bg-gold rounded-full" />
-                  Manutenção predial especializada
-                </li>
-              </ul>
             </div>
           </div>
         </div>
 
-        {/* Coming Soon Section */}
-        <div className="mt-12 bg-navy/5 border border-navy/10 rounded-2xl p-8 text-center">
+        {/* Final Words Section */}
+        <div className="mt-16 bg-navy/5 border border-navy/10 rounded-2xl p-8 text-center max-w-2xl mx-auto">
           <h4 className="font-heading text-xl font-bold text-foreground mb-2">
-            Portfólio em Construção
+            Qualidade Garantida
           </h4>
-          <p className="text-muted-foreground max-w-xl mx-auto">
-            Em breve, apresentaremos aqui os projetos realizados pela L.A
-            Construtora. Enquanto isso, nossa experiência da L.A Calhas inox
-            garante a qualidade dos nossos serviços.
+          <p className="text-muted-foreground">
+            Trabalhamos com os melhores materiais e técnicas construtivas para 
+            garantir que sua obra seja entregue dentro do prazo e com o 
+            padrão de qualidade que você merece.
           </p>
         </div>
       </div>
